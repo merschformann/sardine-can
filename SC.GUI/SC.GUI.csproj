@@ -2,38 +2,25 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <SelfContained>true</SelfContained>
-    <PublishSingleFile>true</PublishSingleFile>
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
-    <TargetFramework>net10.0-windows</TargetFramework>
-    <EnableWindowsTargeting>true</EnableWindowsTargeting>
-    <EnableWindowsTargeting>true</EnableWindowsTargeting>
-    <UseWPF>true</UseWPF>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Logo.ico</ApplicationIcon>
     <Version>1.3.4</Version>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="data\icon_arrow.png" />
-    <None Remove="data\icon_camera.png" />
-    <None Remove="data\icon_cancel.png" />
-    <None Remove="data\icon_clipboard.png" />
-    <None Remove="data\icon_disk.png" />
-    <None Remove="data\icon_folder.png" />
-    <None Remove="data\icon_generate.png" />
-    <None Remove="data\icon_generate_set.png" />
-    <None Remove="data\icon_import.png" />
-    <None Remove="data\icon_refresh.png" />
-    <None Remove="data\icon_rotate.png" />
-    <None Remove="data\icon_solve.png" />
-    <None Remove="data\icon_solve_fast.png" />
-    <None Remove="data\icon_validate.png" />
-    <None Remove="Logo.ico" />
+    <AvaloniaResource Include="Logo.ico" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="HelixToolkit" Version="2.18.0" />
-    <PackageReference Include="HelixToolkit.Core.Wpf" Version="2.18.0" />
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.6" />
+    <!-- 3D rendering (https://github.com/merschformann/aquarium) -->
+    <PackageReference Include="Aquarium.Avalonia" Version="0.1.2" />
   </ItemGroup>
 
   <ItemGroup>
@@ -41,66 +28,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="data\icon_arrow.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_camera.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_cancel.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_clipboard.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_disk.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_folder.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_generate.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_generate_set.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_import.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_refresh.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_rotate.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_solve.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_solve_fast.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="data\icon_validate.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Logo.ico">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Resource>
-  </ItemGroup>
-
-  <ItemGroup>
-    <Compile Update="Properties\Resources.Designer.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
-  </ItemGroup>
-
-  <ItemGroup>
-    <EmbeddedResource Update="Properties\Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-    </EmbeddedResource>
+    <InternalsVisibleTo Include="SC.GUI.Tests" />
   </ItemGroup>
 
 </Project>
