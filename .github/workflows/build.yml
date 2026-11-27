@@ -8,7 +8,7 @@ permissions:
 jobs:
   build:
     name: build & test
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         dotnet-version: ["10.0.x"]
@@ -27,6 +27,7 @@ jobs:
         run: dotnet test --no-restore --verbosity normal
       - name: Test package
         run: dotnet pack -c Release -o ./nupkg SC.Core/SC.Core.csproj
-      - name: Test binary
+      - name: Test binaries
         run: |
-          dotnet publish SC.GUI/SC.GUI.csproj --configuration Release --os win --arch x64 --self-contained
+          dotnet publish SC.GUI/SC.GUI.csproj --configuration Release -r linux-x64 --self-contained -o ./publish/linux-x64
+          dotnet publish SC.GUI/SC.GUI.csproj --configuration Release -r win-x64 --self-contained -o ./publish/win-x64

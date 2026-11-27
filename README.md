@@ -4,6 +4,9 @@ SardineCan is a humble 3D knapsack / bin packing solver with some special
 constraints. It is a collection of constructive heuristics, meta-heuristic
 attempts and linear models with CPLEX & Gurobi bindings.
 
+> [!NOTE]
+> SardineCan dates back to my master thesis (2014), long before AI coding tools. Today, they help keep it maintained, which my limited time would not allow otherwise.
+
 ![sample screenshot](Material/Screenshots/CO2.png "Sample screenshot")
 
 ## Outline
@@ -11,7 +14,7 @@ attempts and linear models with CPLEX & Gurobi bindings.
 - [SC.Service](SC.Service/)
   - Jobmanager/runner as a RESTful service for integration with other applications.
 - [SC.GUI](SC.GUI/)
-  - GUI for experimenting with the algorithms and rendering instances (download from [latest release](https://github.com/merschformann/sardine-can/releases/latest) - Windows only).
+  - GUI for experimenting with the algorithms and rendering instances in 3D (Linux, Windows, macOS; download from the [latest release](https://github.com/merschformann/sardine-can/releases/latest) or run it with `dotnet run --project SC.GUI`).
 - [SC.CLI](SC.CLI/)
   - Command-line interface with a JSON-in/JSON-out style.
 
