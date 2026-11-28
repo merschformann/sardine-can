@@ -134,7 +134,7 @@ namespace SC.Core.ObjectModel.Elements
                 }
 
                 Process qhalfAll = new Process();
-                qhalfAll.StartInfo.FileName = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, (isLinux) ? "qhalf" : "qhalf.exe");
+                qhalfAll.StartInfo.FileName = SC.Core.Toolbox.QHull.GetExecutable("qhalf", isLinux);
                 qhalfAll.StartInfo.Arguments = "s Fp" + " TI " + halfspaceFile + " TO " + polyhedronFile;
                 qhalfAll.StartInfo.UseShellExecute = false;
                 qhalfAll.StartInfo.RedirectStandardError = true;
@@ -161,7 +161,7 @@ namespace SC.Core.ObjectModel.Elements
                 {
 
                     Process qconvex = new Process();
-                    qconvex.StartInfo.FileName = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, (isLinux) ? "qconvex" : "qconvex.exe");
+                    qconvex.StartInfo.FileName = SC.Core.Toolbox.QHull.GetExecutable("qconvex", isLinux);
                     qconvex.StartInfo.Arguments = "FA" + " TI " + polyhedronFile;
                     qconvex.StartInfo.UseShellExecute = false;
                     qconvex.StartInfo.RedirectStandardOutput = true;

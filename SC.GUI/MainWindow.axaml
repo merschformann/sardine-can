@@ -1,0 +1,356 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:c="using:SC.GUI.Controls"
+        xmlns:aq="using:Aquarium.Avalonia"
+        x:Class="SC.GUI.MainWindow"
+        Title="SardineCan"
+        Icon="/Logo.ico"
+        Width="1400" Height="850" MinWidth="800" MinHeight="500">
+
+  <Window.Styles>
+    <Style Selector="StackPanel.toolbar > :is(Control)">
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style Selector="TextBlock.label">
+      <Setter Property="Margin" Value="8,0,2,0" />
+      <Setter Property="Foreground" Value="#555" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style Selector="TabControl.panel > TabItem">
+      <Setter Property="FontSize" Value="15" />
+      <Setter Property="MinHeight" Value="32" />
+      <Setter Property="Padding" Value="10,4" />
+    </Style>
+    <Style Selector="Separator.vertical">
+      <Setter Property="Width" Value="1" />
+      <Setter Property="Height" Value="22" />
+      <Setter Property="Margin" Value="6,0" />
+      <Setter Property="Background" Value="#ccc" />
+    </Style>
+    <Style Selector="TextBlock.section">
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Margin" Value="0,10,0,4" />
+    </Style>
+    <Style Selector="TextBlock.hint">
+      <Setter Property="Foreground" Value="#777" />
+      <Setter Property="FontSize" Value="12" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+    <!-- Forms: label / value pairs -->
+    <Style Selector="Grid.form > TextBlock">
+      <Setter Property="VerticalAlignment" Value="Center" />
+      <Setter Property="Margin" Value="0,2,10,2" />
+      <Setter Property="Foreground" Value="#444" />
+    </Style>
+    <Style Selector="Grid.form > NumericUpDown">
+      <Setter Property="Margin" Value="0,2" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="FormatString" Value="0.###" />
+    </Style>
+    <Style Selector="WrapPanel.checks > CheckBox">
+      <Setter Property="Margin" Value="0,0,12,0" />
+    </Style>
+    <Style Selector="Grid.info TextBlock">
+      <Setter Property="Margin" Value="0,1,12,1" />
+    </Style>
+    <Style Selector="GridSplitter">
+      <Setter Property="Background" Value="#e6e6e6" />
+    </Style>
+  </Window.Styles>
+
+  <DockPanel>
+    <!-- Toolbar -->
+    <Border DockPanel.Dock="Top" BorderBrush="#ddd" BorderThickness="0,0,0,1" Padding="6">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Classes="toolbar" Orientation="Horizontal" Spacing="4" Margin="0,2">
+          <ToggleButton x:Name="ToggleInfo" Content="Info" IsChecked="True" ToolTip.Tip="Show / hide the info panel (Ctrl+I)" IsCheckedChanged="TogglePanes_Changed" />
+          <ToggleButton x:Name="ToggleLog" Content="Log" IsChecked="True" ToolTip.Tip="Show / hide the log (Ctrl+L)" IsCheckedChanged="TogglePanes_Changed" />
+        </StackPanel>
+        <WrapPanel Orientation="Horizontal">
+          <StackPanel Classes="toolbar" Orientation="Horizontal" Spacing="4" Margin="0,2">
+            <ToggleButton x:Name="TogglePanel" Content="☰ Setup" IsChecked="True" ToolTip.Tip="Show / hide the setup panel (Ctrl+B)" IsCheckedChanged="TogglePanes_Changed" />
+            <Button x:Name="ButtonLoad" Content="Load…" ToolTip.Tip="Load an instance (.xinst or .json)" Click="ButtonLoad_Click" />
+            <Button x:Name="ButtonSave" Content="Save…" ToolTip.Tip="Save the current instance (.xinst or .json; with .json, the solution is saved next to it)" Click="ButtonSave_Click" />
+            <Button x:Name="ButtonGenerate" Content="Generate" ToolTip.Tip="Generate an instance with the parameters of the 'Generator' panel" Click="ButtonGenerate_Click" />
+            <Separator Classes="vertical" />
+            <TextBlock Classes="label" Text="Method" />
+            <ComboBox x:Name="ComboMethod" Width="190" ToolTip.Tip="The method used for solving" />
+            <TextBlock Classes="label" Text="Goal" />
+            <ComboBox x:Name="ComboGoal" Width="150" ToolTip.Tip="The optimization goal (linear models)" />
+            <TextBlock Classes="label" Text="Solver" />
+            <ComboBox x:Name="ComboSolver" Width="95" ToolTip.Tip="The solver for the linear models (requires a CPLEX or Gurobi installation)" />
+            <Button x:Name="ButtonSolve" Content="▶ Solve" ToolTip.Tip="Solve the current instance with the selected method (F5)" Click="ButtonSolve_Click" />
+            <Button x:Name="ButtonSolveFast" Content="⏩ Fast" ToolTip.Tip="Solve quickly: no improvement, no tetris handling, no best-fit (Shift+F5)" Click="ButtonSolve_Click" />
+            <Button x:Name="ButtonCancel" Content="■ Cancel" IsEnabled="False" ToolTip.Tip="Cancel the ongoing job (Esc)" Click="ButtonCancel_Click" />
+            <Button x:Name="ButtonValidate" Content="Validate" ToolTip.Tip="Check the shown solution for flaws (overlaps, compatibility, ...)" Click="ButtonValidate_Click" />
+            <Separator Classes="vertical" />
+            <Button x:Name="ButtonFit" Content="Fit" ToolTip.Tip="Fit the scene into the view (F or double click)" Click="ButtonFit_Click" />
+            <Button x:Name="ButtonSnapshot" Content="Snapshot…" ToolTip.Tip="Save the view as PNG or the scene as OBJ / STL" Click="ButtonSnapshot_Click" />
+          </StackPanel>
+        </WrapPanel>
+      </DockPanel>
+    </Border>
+
+    <!-- Status bar -->
+    <Border DockPanel.Dock="Bottom" BorderBrush="#ddd" BorderThickness="0,1,0,0" Padding="8,3">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8">
+          <TextBlock Text="Utilization" Foreground="#555" VerticalAlignment="Center" />
+          <ProgressBar x:Name="ProgressUtilization" Width="140" Height="14" Minimum="0" Maximum="100" VerticalAlignment="Center"
+                       ToolTip.Tip="Volume utilization of the containers in use" />
+          <TextBlock x:Name="TextUtilization" Text="–" Width="60" VerticalAlignment="Center" />
+          <TextBlock Text="Time" Foreground="#555" VerticalAlignment="Center" Margin="8,0,0,0" />
+          <TextBlock x:Name="TextTime" Text="00:00:00" FontFamily="monospace" VerticalAlignment="Center" ToolTip.Tip="Runtime of the ongoing or last job" />
+        </StackPanel>
+        <TextBlock x:Name="TextStatus" Foreground="#555" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+      </DockPanel>
+    </Border>
+
+    <Grid x:Name="MainGrid" ColumnDefinitions="400,Auto,*,Auto,320">
+      <!-- Setup panel -->
+      <TabControl x:Name="SidePanel" Grid.Column="0" Classes="panel" Padding="0" Margin="4,0,0,0">
+        <TabItem Header="Generator">
+          <ScrollViewer>
+            <StackPanel Margin="8" Spacing="2">
+              <TextBlock Classes="section" Text="Containers" Margin="0,0,0,4" />
+              <CheckBox x:Name="CheckRealistic" Content="Realistic containers (air cargo ULDs)" ToolTip.Tip="Generate realistic containers like the LD3 instead of random ones" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto" x:Name="GridRandomContainers">
+                <TextBlock Text="Count" ToolTip.Tip="The number of containers to generate" />
+                <NumericUpDown x:Name="NumContainerCount" Grid.Column="1" Value="1" Minimum="0" Increment="1" FormatString="0" />
+                <TextBlock Grid.Row="1" Text="Min size" Margin="0,2,10,2" ToolTip.Tip="The minimal side length of a container" />
+                <NumericUpDown x:Name="NumContainerMinSize" Grid.Row="1" Grid.Column="1" Value="10" Minimum="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="Max size" Margin="10,2,10,2" ToolTip.Tip="The maximal side length of a container" />
+                <NumericUpDown x:Name="NumContainerMaxSize" Grid.Row="1" Grid.Column="3" Value="10" Minimum="0" />
+              </Grid>
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto,Auto" x:Name="GridRealisticContainers" IsVisible="False">
+                <TextBlock Text="LD3" />
+                <NumericUpDown x:Name="NumLD3" Grid.Column="1" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Column="2" Text="AKW" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumAKW" Grid.Column="3" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="1" Text="AMP" />
+                <NumericUpDown x:Name="NumAMP" Grid.Row="1" Grid.Column="1" Value="0" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="RKN" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumRKN" Grid.Row="1" Grid.Column="3" Value="0" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="2" Text="AMJ" />
+                <NumericUpDown x:Name="NumAMJ" Grid.Row="2" Grid.Column="1" Value="0" Minimum="0" FormatString="0" />
+              </Grid>
+
+              <TextBlock Classes="section" Text="Pieces" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto,Auto">
+                <TextBlock Text="Count" ToolTip.Tip="The number of pieces to generate" />
+                <NumericUpDown x:Name="NumPieceCount" Grid.Column="1" Value="20" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="1" Text="Min size" ToolTip.Tip="The minimal side length of a piece" />
+                <NumericUpDown x:Name="NumPieceMinSize" Grid.Row="1" Grid.Column="1" Value="2" Minimum="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="Max size" Margin="10,2,10,2" ToolTip.Tip="The maximal side length of a piece" />
+                <NumericUpDown x:Name="NumPieceMaxSize" Grid.Row="1" Grid.Column="3" Value="5" Minimum="0" />
+                <TextBlock Grid.Row="2" Text="Min equals" ToolTip.Tip="The minimal number of equal pieces generated in a row" />
+                <NumericUpDown x:Name="NumMinEquals" Grid.Row="2" Grid.Column="1" Value="2" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="2" Grid.Column="2" Text="Max equals" Margin="10,2,10,2" ToolTip.Tip="The maximal number of equal pieces generated in a row" />
+                <NumericUpDown x:Name="NumMaxEquals" Grid.Row="2" Grid.Column="3" Value="4" Minimum="0" FormatString="0" />
+              </Grid>
+
+              <CheckBox x:Name="CheckGenerateTetris" Content="Tetris pieces (L, T, U shapes)" Margin="0,8,0,0" ToolTip.Tip="Generate tetris-like pieces instead of simple boxes" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto,Auto,Auto" x:Name="GridTetris" IsEnabled="False">
+                <TextBlock Text="Box weight" ToolTip.Tip="The weight for generating a box shaped piece" />
+                <NumericUpDown x:Name="NumWeightBox" Grid.Column="1" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Column="2" Text="L weight" Margin="10,2,10,2" ToolTip.Tip="The weight for generating an L shaped piece" />
+                <NumericUpDown x:Name="NumWeightL" Grid.Column="3" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="1" Text="T weight" ToolTip.Tip="The weight for generating a T shaped piece" />
+                <NumericUpDown x:Name="NumWeightT" Grid.Row="1" Grid.Column="1" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="U weight" Margin="10,2,10,2" ToolTip.Tip="The weight for generating a U shaped piece" />
+                <NumericUpDown x:Name="NumWeightU" Grid.Row="1" Grid.Column="3" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="2" Text="Thickness L" ToolTip.Tip="The interior break determining the shape of the piece (small: small clippings, big: big ones) [0,1]" />
+                <NumericUpDown x:Name="NumBreakL" Grid.Row="2" Grid.Column="1" Value="0.2" Minimum="0" Maximum="1" Increment="0.1" />
+                <TextBlock Grid.Row="2" Grid.Column="2" Text="Thickness T" Margin="10,2,10,2" ToolTip.Tip="The interior break determining the shape of the piece [0,1]" />
+                <NumericUpDown x:Name="NumBreakT" Grid.Row="2" Grid.Column="3" Value="0.5" Minimum="0" Maximum="1" Increment="0.1" />
+                <TextBlock Grid.Row="3" Text="Thickness U" ToolTip.Tip="The interior break determining the shape of the piece [0,1]" />
+                <NumericUpDown x:Name="NumBreakU" Grid.Row="3" Grid.Column="1" Value="0.5" Minimum="0" Maximum="1" Increment="0.1" />
+              </Grid>
+
+              <TextBlock Classes="section" Text="General" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*">
+                <TextBlock Text="Rounding" ToolTip.Tip="The number of decimals of all lengths" />
+                <NumericUpDown x:Name="NumRounding" Grid.Column="1" Value="0" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Column="2" Text="Seed" Margin="10,2,10,2" ToolTip.Tip="The seed for the random generation" />
+                <NumericUpDown x:Name="NumGeneratorSeed" Grid.Column="3" Value="0" FormatString="0" />
+              </Grid>
+              <StackPanel Orientation="Horizontal" Spacing="6" Margin="0,10,0,0">
+                <Button x:Name="ButtonGenerate2" Content="Generate" Click="ButtonGenerate_Click" ToolTip.Tip="Generate one instance with these parameters" />
+                <Button x:Name="ButtonGenerateSet" Content="Generate set…" Click="ButtonGenerateSet_Click" ToolTip.Tip="Generate multiple instances (seeds 1..count) and save them to a folder" />
+                <NumericUpDown x:Name="NumInstanceCount" Value="10" Minimum="1" FormatString="0" Width="110" ToolTip.Tip="The number of instances to generate as set" />
+              </StackPanel>
+            </StackPanel>
+          </ScrollViewer>
+        </TabItem>
+
+        <TabItem Header="Settings">
+          <ScrollViewer>
+            <StackPanel Margin="8" Spacing="2">
+              <TextBlock Classes="section" Text="Constraints" Margin="0,0,0,4" />
+              <WrapPanel Classes="checks">
+                <CheckBox x:Name="CheckGravity" Content="Gravity" IsChecked="True" ToolTip.Tip="Handle gravity where available" />
+                <CheckBox x:Name="CheckRotation" Content="Rotation" IsChecked="True" ToolTip.Tip="Allow rotating pieces where available" />
+                <CheckBox x:Name="CheckForbiddenOrientations" Content="Forbidden orientations" IsChecked="True" ToolTip.Tip="Handle forbidden orientations where available" />
+                <CheckBox x:Name="CheckStackability" Content="Stackability" IsChecked="True" ToolTip.Tip="Handle stackability where available" />
+                <CheckBox x:Name="CheckCompatibility" Content="Compatibility" IsChecked="True" ToolTip.Tip="Handle (material) compatibility where available" />
+              </WrapPanel>
+
+              <TextBlock Classes="section" Text="Heuristics" />
+              <CheckBox x:Name="CheckTuned" Content="Use tuned parameters" IsChecked="True" ToolTip.Tip="Use the tuned parameters of the method (ignores the settings below)" />
+              <WrapPanel Classes="checks" x:Name="PanelHeuristic" IsEnabled="False">
+                <CheckBox x:Name="CheckTetris" Content="Tetris" IsChecked="True" ToolTip.Tip="Handle tetris-like pieces where available" />
+                <CheckBox x:Name="CheckImprovement" Content="Improve" IsChecked="True" ToolTip.Tip="Improve constructed solutions" />
+                <CheckBox x:Name="CheckScoreOrder" Content="Score based order" IsChecked="True" ToolTip.Tip="Reorder pieces based on their score (otherwise: no reordering)" />
+              </WrapPanel>
+              <Grid Classes="form" ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" x:Name="GridHeuristic" IsEnabled="False">
+                <TextBlock Text="Merit (best fit)" ToolTip.Tip="The merit function for best-fit insertion (None: first fit)" />
+                <ComboBox x:Name="ComboMerit" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" />
+                <TextBlock Grid.Row="1" Text="Piece order" ToolTip.Tip="The initial order of the pieces" />
+                <ComboBox x:Name="ComboPieceOrder" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" />
+              </Grid>
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*">
+                <TextBlock Text="Threads" ToolTip.Tip="The number of threads to use (0: all)" />
+                <NumericUpDown x:Name="NumThreads" Grid.Column="1" Value="0" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Column="2" Text="Seed" Margin="10,2,10,2" ToolTip.Tip="The seed of the heuristics" />
+                <NumericUpDown x:Name="NumSeed" Grid.Column="3" Value="3" FormatString="0" />
+              </Grid>
+
+              <TextBlock Classes="section" Text="Drawing" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto">
+                <TextBlock Text="Coloring" ToolTip.Tip="How to color the pieces" />
+                <ComboBox x:Name="ComboColoring" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" />
+                <TextBlock Grid.Row="1" Text="Palette" ToolTip.Tip="The colors to use" />
+                <ComboBox x:Name="ComboPalette" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" />
+              </Grid>
+              <WrapPanel Classes="checks">
+                <CheckBox x:Name="CheckLabels" Content="Piece IDs" ToolTip.Tip="Draw the IDs onto the pieces" />
+                <CheckBox x:Name="CheckMarkSpecials" Content="Mark specials" ToolTip.Tip="Stripes on special pieces: white = not stackable, black = forbidden orientations, crossed = both" />
+                <CheckBox x:Name="CheckExtremePoints" Content="Extreme points" ToolTip.Tip="Draw the extreme points of the containers (where available)" />
+                <CheckBox x:Name="CheckFitAfterDrawing" Content="Fit after drawing" ToolTip.Tip="Fit the view whenever a new solution is drawn" />
+                <CheckBox x:Name="CheckDrawLoadedSolution" Content="Draw loaded solution" IsChecked="True" ToolTip.Tip="Draw the best solution contained in a loaded instance file (if any)" />
+              </WrapPanel>
+
+              <TextBlock Classes="section" Text="Export" />
+              <TextBlock Classes="hint" x:Name="TextExportDir" />
+              <Grid Classes="form" ColumnDefinitions="Auto,*">
+                <TextBlock Text="After drawing" ToolTip.Tip="Export every drawn solution to the export folder" />
+                <ComboBox x:Name="ComboExport" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" SelectedIndex="0">
+                  <ComboBoxItem>No export</ComboBoxItem>
+                  <ComboBoxItem>Screenshot (PNG)</ComboBoxItem>
+                  <ComboBoxItem>All formats (PNG, OBJ, STL)</ComboBoxItem>
+                </ComboBox>
+              </Grid>
+              <CheckBox x:Name="CheckExportOffload" Content="Include pieces not packed" IsChecked="True" ToolTip.Tip="Include the pieces that were not packed when exporting" />
+            </StackPanel>
+          </ScrollViewer>
+        </TabItem>
+
+        <TabItem Header="Evaluation">
+          <ScrollViewer>
+            <StackPanel Margin="8" Spacing="2">
+              <TextBlock Classes="section" Text="Classic evaluation" Margin="0,0,0,2" />
+              <TextBlock Classes="hint" Text="Generates instances with increasing numbers of containers and pieces and solves them with the method below. Results go to the export folder." />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto">
+                <TextBlock Text="Containers from" />
+                <NumericUpDown x:Name="NumEvalContainerMin" Grid.Column="1" Value="1" Minimum="1" FormatString="0" />
+                <TextBlock Grid.Column="2" Text="to" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumEvalContainerMax" Grid.Column="3" Value="1" Minimum="1" FormatString="0" />
+                <TextBlock Grid.Row="1" Text="Container size" />
+                <NumericUpDown x:Name="NumEvalContainerMinSize" Grid.Row="1" Grid.Column="1" Value="10" Minimum="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="to" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumEvalContainerMaxSize" Grid.Row="1" Grid.Column="3" Value="10" Minimum="0" />
+                <TextBlock Grid.Row="2" Text="Max pieces" />
+                <NumericUpDown x:Name="NumEvalPieceCount" Grid.Row="2" Grid.Column="1" Value="10" Minimum="1" FormatString="0" />
+                <TextBlock Grid.Row="2" Grid.Column="2" Text="Rounding" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumEvalRounding" Grid.Row="2" Grid.Column="3" Value="0" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="3" Text="Piece size" />
+                <NumericUpDown x:Name="NumEvalPieceMinSize" Grid.Row="3" Grid.Column="1" Value="1" Minimum="0" />
+                <TextBlock Grid.Row="3" Grid.Column="2" Text="to" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumEvalPieceMaxSize" Grid.Row="3" Grid.Column="3" Value="4" Minimum="0" />
+                <TextBlock Grid.Row="4" Text="Equal pieces" />
+                <NumericUpDown x:Name="NumEvalMinEquals" Grid.Row="4" Grid.Column="1" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="4" Grid.Column="2" Text="to" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumEvalMaxEquals" Grid.Row="4" Grid.Column="3" Value="1" Minimum="0" FormatString="0" />
+                <TextBlock Grid.Row="5" Text="Seed passes" ToolTip.Tip="The number of passes with the same values but different random seeds" />
+                <NumericUpDown x:Name="NumEvalSeedPasses" Grid.Row="5" Grid.Column="1" Value="1" Minimum="1" FormatString="0" />
+              </Grid>
+              <Grid Classes="form" ColumnDefinitions="Auto,*">
+                <TextBlock Text="Method" />
+                <ComboBox x:Name="ComboEvalMethod" Grid.Column="1" HorizontalAlignment="Stretch" Margin="0,2" />
+              </Grid>
+              <TextBlock Classes="hint" Text="Goal and solver of the toolbar apply." />
+              <Button x:Name="ButtonEvaluate" Content="Run evaluation" Margin="0,6,0,0" Click="ButtonEvaluate_Click" />
+
+              <TextBlock Classes="section" Text="Folder evaluation" />
+              <TextBlock Classes="hint" Text="Solves all .xinst files of a folder with the method and settings of the toolbar / settings panel. Results are written to the folder." />
+              <DockPanel Margin="0,4,0,0">
+                <Button DockPanel.Dock="Right" Content="Choose…" Margin="4,0,0,0" Click="ButtonChooseFolder_Click" />
+                <TextBox x:Name="TextEvalFolder" PlaceholderText="Folder with instances" />
+              </DockPanel>
+              <Grid Classes="form" ColumnDefinitions="Auto,*">
+                <TextBlock Text="Timeout (s)" />
+                <NumericUpDown x:Name="NumEvalFolderTimeout" Grid.Column="1" Value="300" Minimum="1" FormatString="0" />
+              </Grid>
+              <CheckBox x:Name="CheckEvalFolderDetailedLog" Content="Detailed log" />
+              <Button x:Name="ButtonEvaluateFolder" Content="Run folder evaluation" Margin="0,6,0,0" Click="ButtonEvaluateFolder_Click" />
+
+              <TextBlock Classes="section" Text="Homogeneous piece filling" />
+              <TextBlock Classes="hint" Text="Fills a container with as many pieces of one kind as possible, for each SKU of a CSV file (name;length;width;height, with header). Uses the method of the toolbar." />
+              <Grid Classes="form" ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto">
+                <TextBlock Text="Length" />
+                <NumericUpDown x:Name="NumFillLength" Grid.Column="1" Value="600" Minimum="0" />
+                <TextBlock Grid.Column="2" Text="Width" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumFillWidth" Grid.Column="3" Value="400" Minimum="0" />
+                <TextBlock Grid.Row="1" Text="Height" />
+                <NumericUpDown x:Name="NumFillHeight" Grid.Row="1" Grid.Column="1" Value="330" Minimum="0" />
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="Timeout (s)" Margin="10,2,10,2" />
+                <NumericUpDown x:Name="NumFillTimeout" Grid.Row="1" Grid.Column="3" Value="60" Minimum="1" />
+              </Grid>
+              <DockPanel Margin="0,4,0,0">
+                <Button DockPanel.Dock="Right" Content="Choose…" Margin="4,0,0,0" Click="ButtonChooseFillingData_Click" />
+                <TextBox x:Name="TextFillFile" PlaceholderText="CSV file with SKUs" />
+              </DockPanel>
+              <Button x:Name="ButtonFill" Content="Run filling" Margin="0,6,0,0" Click="ButtonFill_Click" />
+            </StackPanel>
+          </ScrollViewer>
+        </TabItem>
+
+        <TabItem Header="Experimental">
+          <StackPanel Margin="8" Spacing="6">
+            <TextBlock Classes="section" Text="Orientation overview" Margin="0,0,0,0" />
+            <TextBlock Classes="hint" Text="Shows some pieces in all 24 orientations." />
+            <CheckBox x:Name="CheckOrientationBreak" Content="Break lines after 12 orientations" IsChecked="True" />
+            <Button Content="Show orientations" Click="ButtonOrientations_Click" />
+          </StackPanel>
+        </TabItem>
+      </TabControl>
+      <GridSplitter x:Name="SidePanelSplitter" Grid.Column="1" Width="5" ResizeDirection="Columns" />
+
+      <!-- 3D view and log -->
+      <Grid x:Name="CenterGrid" Grid.Column="2" RowDefinitions="*,Auto,160">
+        <Panel>
+          <aq:AquariumView x:Name="View" />
+          <c:LabelOverlay x:Name="Labels" />
+          <TextBlock x:Name="TextPlaceholder" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#888" TextAlignment="Center"
+                     Text="Load or generate an instance to get started.&#10;Left drag: rotate · Right drag: pan · Wheel: zoom · Click: select · Double click: fit" IsHitTestVisible="False" />
+          <TextBlock x:Name="Text3DError" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#b00" TextWrapping="Wrap" Margin="20" IsVisible="False" />
+        </Panel>
+        <GridSplitter x:Name="LogSplitter" Grid.Row="1" Height="5" ResizeDirection="Rows" />
+        <TextBox x:Name="TextLog" Grid.Row="2" IsReadOnly="True" FontFamily="monospace" FontSize="12" TextWrapping="NoWrap" AcceptsReturn="True"
+                 ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto" />
+      </Grid>
+
+      <!-- Info panel -->
+      <GridSplitter x:Name="InfoPanelSplitter" Grid.Column="3" Width="5" ResizeDirection="Columns" />
+      <ScrollViewer x:Name="InfoPanel" Grid.Column="4">
+        <StackPanel Margin="10,8" Spacing="2">
+          <TextBlock Classes="section" Text="Solution" Margin="0,0,0,4" />
+          <Grid x:Name="GridSolution" Classes="info" ColumnDefinitions="Auto,*" />
+          <TextBlock Classes="section" Text="Selection" />
+          <TextBlock x:Name="TextSelectionHint" Classes="hint" Text="Click on a piece or container to see its details." />
+          <Grid x:Name="GridSelection" Classes="info" ColumnDefinitions="Auto,*" />
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+  </DockPanel>
+</Window>

@@ -1,5 +1,5 @@
 # >>> 1st stage: build the application
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:8.0-alpine AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS build
 ARG TARGETARCH
 ARG BUILDPLATFORM
 
@@ -17,7 +17,7 @@ RUN dotnet publish "SC.Service.csproj" -c Release -o /app/publish \
     -a $TARGETARCH
 
 # >>> 3rd stage: create the final image
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/runtime-deps:8.0-alpine AS final
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/runtime-deps:10.0-alpine AS final
 LABEL org.opencontainers.image.source="https://github.com/merschformann/sardine-can"
 ARG TARGETARCH
 ARG BUILDPLATFORM
