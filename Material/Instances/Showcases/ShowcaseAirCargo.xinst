@@ -1,0 +1,3612 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Instance Version="1.1" Name="ShowcaseAirCargo">
+  <Containers>
+    <Container ID="0" MaxWeight="Infinity">
+      <Cube Length="15.3" Width="20.1" Height="16.3">
+        <Point X="0" Y="0" Z="0" />
+      </Cube>
+      <Slants>
+        <Slant ID="0">
+          <Position>
+            <Point X="0" Y="15.6" Z="0" />
+          </Position>
+          <Normal>
+            <Point X="0" Y="0.7071067811865475" Z="-0.7071067811865475" />
+          </Normal>
+        </Slant>
+      </Slants>
+    </Container>
+    <Container ID="1" MaxWeight="Infinity">
+      <Cube Length="15.3" Width="20.1" Height="16.3">
+        <Point X="0" Y="0" Z="0" />
+      </Cube>
+      <Slants>
+        <Slant ID="0">
+          <Position>
+            <Point X="0" Y="15.6" Z="0" />
+          </Position>
+          <Normal>
+            <Point X="0" Y="0.7071067811865475" Z="-0.7071067811865475" />
+          </Normal>
+        </Slant>
+      </Slants>
+    </Container>
+    <Container ID="2" MaxWeight="Infinity">
+      <Cube Length="23.9" Width="14.4" Height="11.1">
+        <Point X="0" Y="0" Z="0" />
+      </Cube>
+      <Slants>
+        <Slant ID="0">
+          <Position>
+            <Point X="4.65" Y="0" Z="0" />
+          </Position>
+          <Normal>
+            <Point X="-0.7071067811865475" Y="0" Z="-0.7071067811865475" />
+          </Normal>
+        </Slant>
+        <Slant ID="1">
+          <Position>
+            <Point X="19.25" Y="0" Z="0" />
+          </Position>
+          <Normal>
+            <Point X="0.7071067811865475" Y="0" Z="-0.7071067811865475" />
+          </Normal>
+        </Slant>
+      </Slants>
+    </Container>
+    <Container ID="3" MaxWeight="Infinity">
+      <Cube Length="15.3" Width="20.1" Height="16.3">
+        <Point X="0" Y="0" Z="0" />
+      </Cube>
+      <VirtualPieces>
+        <VirtualPiece ID="0" FixedOrientation="0" FixedPosition="1;17.1;11">
+          <Components>
+            <Cubes>
+              <Cube Length="13.3" Width="3" Height="5">
+                <Point X="0" Y="0" Z="0" />
+              </Cube>
+            </Cubes>
+          </Components>
+        </VirtualPiece>
+      </VirtualPieces>
+      <Slants>
+        <Slant ID="0">
+          <Position>
+            <Point X="0" Y="15.6" Z="0" />
+          </Position>
+          <Normal>
+            <Point X="0" Y="0.7071067811865475" Z="-0.7071067811865475" />
+          </Normal>
+        </Slant>
+      </Slants>
+    </Container>
+  </Containers>
+  <Pieces>
+    <Piece ID="1" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="12" Width="6" Height="1">
+            <Point X="0" Y="0" Z="6" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="11" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="2" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="12" Width="6" Height="1">
+            <Point X="0" Y="0" Z="6" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="11" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="3" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="12" Width="6" Height="1">
+            <Point X="0" Y="0" Z="6" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="11" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="4" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="12" Width="6" Height="1">
+            <Point X="0" Y="0" Z="6" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+          <Cube Length="1" Width="6" Height="6">
+            <Point X="11" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="5" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="6" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="7" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="8" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="9" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="10" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="11" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="12" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="13" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="14" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="15" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="16" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="17" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="18" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="19" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="20" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="21" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="22" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="23" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="24" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="25" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="26" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="27" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="28" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="29" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="30" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="31" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="32" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="33" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="34" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="35" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="36" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="37" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="38" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="39" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="40" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="41" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="42" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="43" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="44" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="45" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="46" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="47" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="48" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="49" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="50" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="51" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="52" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="53" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="54" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="55" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="56" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="57" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="58" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="59" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="60" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="61" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="62" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="63" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="64" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="65" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="66" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="67" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="68" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="69" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="70" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="71" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="72" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="73" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="74" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="75" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="76" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="77" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="78" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="79" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="80" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="81" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="82" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="83" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="84" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="85" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="86" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="87" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="88" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="89" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="90" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="91" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="92" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="93" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="94" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="4">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="95" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="96" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="97" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="98" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="99" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="100" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="101" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="102" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="103" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="104" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="105" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="106" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="107" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="108" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="109" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="110" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="111" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="112" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="113" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="114" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="115" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="116" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="117" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="118" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="119" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="120" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="121" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="122" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="123" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="124" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="125" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="126" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="127" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="128" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="129" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="130" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="131" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="132" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="133" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="134" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="135" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="136" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="137" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="138" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="139" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="140" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="141" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="142" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="143" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="144" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="145" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="146" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="147" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="148" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="149" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="150" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="151" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="152" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="153" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="154" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="155" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="156" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="157" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="158" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="159" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="160" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="161" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="162" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="163" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="164" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="165" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="166" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="167" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="168" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="169" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="170" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="171" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="172" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="173" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="174" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="175" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="176" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="177" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="178" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="179" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="180" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="181" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="182" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="183" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="184" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="3">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="185" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="186" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="187" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="188" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="189" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="190" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="191" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="192" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="193" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="194" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="195" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="196" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="197" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="198" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="199" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="200" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="201" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="202" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="203" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="204" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="205" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="206" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="207" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="208" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="209" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="210" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="211" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="212" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="213" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="214" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="215" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="216" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="217" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="218" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="219" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="220" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="221" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="222" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="223" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="224" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="225" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="226" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="227" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="228" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="229" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="230" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="231" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="232" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="233" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="234" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="235" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="236" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="237" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="238" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="239" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="240" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="241" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="242" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="243" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="244" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="245" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="246" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="247" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="248" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="249" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="250" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="251" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="252" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="253" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="254" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="6" Width="4" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="255" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="256" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="257" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="258" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="259" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="260" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="261" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="262" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="263" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="264" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="265" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="266" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="267" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="268" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="269" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="270" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="271" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="272" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="273" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="274" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="275" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="276" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="277" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="278" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="279" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="280" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="281" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="282" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="283" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="284" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="285" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="286" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="287" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="288" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="289" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="290" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="291" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="292" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="293" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="294" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="295" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="296" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="297" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="298" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="299" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="300" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="301" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="302" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="303" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="304" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="305" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="306" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="307" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="308" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="309" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="310" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="311" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="312" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="313" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="314" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="315" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="316" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="317" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="318" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="319" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="320" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="321" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="322" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="323" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="324" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="325" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="326" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="327" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="328" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="329" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="330" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="331" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="332" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="333" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="334" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="335" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="336" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="337" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="338" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="339" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="340" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="341" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="342" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="343" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="344" ForbiddenOrientations="" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="3" Width="2" Height="2">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="345" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="346" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="347" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="348" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="349" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="350" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="351" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="352" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="353" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="354" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="355" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="356" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="357" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="358" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="359" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="360" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="361" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="362" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="363" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="364" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="365" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="366" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="367" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="368" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="369" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="370" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="371" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="372" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="373" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="374" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="375" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="376" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="377" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="378" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="379" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="380" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="381" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="382" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="383" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="384" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="385" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="386" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="387" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="388" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+    <Piece ID="389" ForbiddenOrientations="4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23" Weight="0" Material="Default" Stackable="True">
+      <Components>
+        <Cubes>
+          <Cube Length="4" Width="3" Height="6">
+            <Point X="0" Y="0" Z="0" />
+          </Cube>
+        </Cubes>
+      </Components>
+    </Piece>
+  </Pieces>
+  <Solutions />
+</Instance>

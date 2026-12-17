@@ -32,6 +32,7 @@ namespace SC.GUI.Rendering
         private readonly List<object> _pieceObjects = new(), _offloadObjects = new(), _floorObjects = new();
         private readonly InstanceBatch _pieces, _offload, _floors, _selection;
         private readonly Dictionary<Container, Vector3> _offsets = new();
+        private Dictionary<VariablePiece, int> _shapeIndices;
 
         /// <summary>
         /// The scene to render.
@@ -87,6 +88,8 @@ namespace SC.GUI.Rendering
             var floors = new List<Aquarium.Instance>();
             var points = new List<Aquarium.Instance>();
             bool wire = options.Coloring == ColoringMode.WireFrame;
+            if (options.Coloring == ColoringMode.Shape)
+                result._shapeIndices = GetShapeIndices(instance.Pieces);
 
             List<Container> containers = instance.Containers.ToList();
             float minContainerSide = containers.Count > 0 ? (float)containers.Min(c => Math.Min(c.Mesh.Length, Math.Min(c.Mesh.Width, c.Mesh.Height))) : 1;
@@ -180,7 +183,7 @@ namespace SC.GUI.Rendering
         private void AddPiece(VariablePiece piece, ComponentsSet shape, Vector3 position, DrawOptions options,
             List<Aquarium.Instance> target, List<object> objects, List<Line> lines, List<Line> stripes, bool wire)
         {
-            Color4 color = Palette.Select(piece, options.Coloring, options.Pallet);
+            Color4 color = Palette.Select(piece, options.Coloring, options.Pallet, _shapeIndices?.GetValueOrDefault(piece) ?? 0);
             if (wire) color = color with { A = 0 };
             MeshCube top = shape.Components.OrderByDescending(c => c.RelPosition.Z + c.Height).First();
             foreach (MeshCube component in shape.Components)
@@ -196,6 +199,25 @@ namespace SC.GUI.Rendering
                 if (options.Labels && component == top)
                     _labels.Add(new Label3D(min + new Vector3(size.X / 2, size.Y / 2, size.Z), piece.ID.ToString(), Math.Min(size.X, size.Y)));
             }
+        }
+
+        /// <summary>
+        /// Numbers the distinct shapes of the pieces (in order of their first occurrence).
+        /// </summary>
+        private static Dictionary<VariablePiece, int> GetShapeIndices(IEnumerable<VariablePiece> pieces)
+        {
+            var shapes = new Dictionary<string, int>();
+            var result = new Dictionary<VariablePiece, int>();
+            foreach (VariablePiece piece in pieces)
+            {
+                string key = string.Join(";", piece.Original.Components
+                    .Select(c => FormattableString.Invariant($"{c.RelPosition.X:F3},{c.RelPosition.Y:F3},{c.RelPosition.Z:F3},{c.Length:F3},{c.Width:F3},{c.Height:F3}"))
+                    .OrderBy(c => c, StringComparer.Ordinal));
+                if (!shapes.TryGetValue(key, out int index))
+                    shapes[key] = index = shapes.Count;
+                result[piece] = index;
+            }
+            return result;
         }
 
         /// <summary>

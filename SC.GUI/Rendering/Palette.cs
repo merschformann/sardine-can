@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using Aquarium;
 using Avalonia.Media;
 using SC.Core.ObjectModel.Additionals;
@@ -65,14 +66,24 @@ namespace SC.GUI.Rendering
         public static Color4[] Get(ColoringPallet pallet) => pallet == ColoringPallet.Full ? Full : Beamer;
 
         /// <summary>
+        /// The beamer colors reordered to make neighboring shapes easy to tell apart (sky blue, salmon, sea green, pink, ...).
+        /// </summary>
+        private static readonly int[] BeamerShapeOrder = { 5, 4, 1, 0, 3, 10, 6, 2, 7, 11, 9, 8, 12 };
+        private static readonly int[] FullShapeOrder = Enumerable.Range(0, Full.Length).ToArray();
+
+        private static int[] ShapeOrder(Color4[] colors) => colors == Beamer ? BeamerShapeOrder : FullShapeOrder;
+
+        /// <summary>
         /// Selects a color for the given piece according to the coloring mode.
         /// </summary>
-        public static Color4 Select(VariablePiece piece, ColoringMode mode, ColoringPallet pallet)
+        /// <param name="shapeIndex">The index of the piece's shape among the instance's shapes (for <see cref="ColoringMode.Shape"/>).</param>
+        public static Color4 Select(VariablePiece piece, ColoringMode mode, ColoringPallet pallet, int shapeIndex = 0)
         {
             Color4[] colors = Get(pallet);
             Color4 ByFlag(int flag) => piece.GetFlag(flag) is int value ? colors[((value % colors.Length) + colors.Length) % colors.Length] : Black;
             return mode switch
             {
+                ColoringMode.Shape => colors[ShapeOrder(colors)[shapeIndex % colors.Length]],
                 ColoringMode.ClassDependent => piece.Material != null && PerMaterial.TryGetValue(piece.Material.MaterialClass, out Color4 color) ? color : C(Colors.Gray),
                 ColoringMode.WireFrame => Black,
                 ColoringMode.Flag0 => ByFlag(0),

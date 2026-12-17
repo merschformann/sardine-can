@@ -33,3 +33,22 @@ The UI is built with [Avalonia](https://avaloniaui.net/), the 3D view with
 
 Ctrl+B / Ctrl+I / Ctrl+L show or hide the setup panel, the info panel and the
 log.
+
+## Showcases
+
+[Material/Instances/Showcases](../Material/Instances/Showcases/) contains
+instances to play with, for example:
+
+- `ShowcaseTetrisDesks.xinst`: desks (this side up) with room for crates
+  underneath, L-shaped steps that interlock and some boxes. The pieces only fit
+  when packed with their true shapes ("Tetris" handling, on by default; the
+  "Fast" button turns it off):
+
+  ![Tetris handling on and off](../Material/Screenshots/tetris.png)
+
+- `ShowcaseAirCargo.xinst`: air cargo containers (ULDs with slanted walls and a
+  cooling unit) and more Euro crates and desks than fit. The improvement keeps
+  going here: cancel (Esc) once you are happy, the best solution stays.
+
+Set the coloring to "Shape" (settings) to give pieces of the same shape the same
+color.

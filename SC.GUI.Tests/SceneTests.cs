@@ -79,6 +79,33 @@ namespace SC.GUI.Tests
         }
 
         [Fact]
+        public void ShapeColoringGivesEqualShapesEqualColors()
+        {
+            var instance = new SC.Core.ObjectModel.Instance();
+            instance.Containers.AddRange(InstanceGenerator.GenerateContainer(1, 10, 10, 0, 1));
+            VariablePiece Piece(int id, params (double x, double z, double l, double h)[] cubes)
+            {
+                var piece = new VariablePiece { ID = id };
+                foreach (var (x, z, l, h) in cubes) piece.AddComponent(x, 0, z, l, 1, h);
+                piece.Seal();
+                return piece;
+            }
+            instance.Pieces.Add(Piece(1, (0, 0, 2, 1)));
+            instance.Pieces.Add(Piece(2, (0, 0, 1, 2), (1, 0, 1, 1))); // L
+            instance.Pieces.Add(Piece(3, (1, 0, 1, 1), (0, 0, 1, 2))); // same L, components in another order
+            instance.Pieces.Add(Piece(4, (0, 0, 2, 1)));
+            COSolution solution = instance.CreateSolution(new Configuration { Tetris = true });
+            SolutionScene scene = SolutionScene.Build(solution, new DrawOptions(Coloring: ColoringMode.Shape), new SlantMeshCache());
+            InstanceBatch offload = scene.Scene.Batches.OfType<InstanceBatch>().Single(b => b.Name == "Offload");
+            // Instances: piece 1, piece 2 (2 components), piece 3 (2 components), piece 4
+            Color4[] colors = Enumerable.Range(0, offload.Count).Select(i => offload.Get(i).Color).ToArray();
+            Assert.Equal(6, colors.Length);
+            Assert.Equal(colors[0], colors[5]);
+            Assert.All(colors[1..5], c => Assert.Equal(colors[1], c));
+            Assert.NotEqual(colors[0], colors[1]);
+        }
+
+        [Fact]
         public void ExportsObjAndStl()
         {
             COSolution solution = Solve(10);

@@ -7,7 +7,7 @@ attempts and linear models with CPLEX & Gurobi bindings.
 > [!NOTE]
 > SardineCan dates back to my master thesis (2014), long before AI coding tools. Today, they help keep it maintained, which my limited time would not allow otherwise.
 
-![sample screenshot](Material/Screenshots/CO2.png "Sample screenshot")
+![sample screenshot](Material/Screenshots/aircargo.png "Air cargo containers (ULDs) packed with Euro crates and desks")
 
 ## Outline
 

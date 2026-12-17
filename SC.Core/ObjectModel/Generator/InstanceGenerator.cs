@@ -255,7 +255,7 @@ namespace SC.Core.ObjectModel.Generator
                 // Possibly make it non rotatable
                 if (random.NextDouble() > 0.9)
                 {
-                    nextTetrisItem.ForbiddenOrientations = new HashSet<int>(MeshConstants.ORIENTATIONS_THIS_SIDE_UP);
+                    nextTetrisItem.ForbiddenOrientations = new HashSet<int>(MeshConstants.ORIENTATIONS.Except(MeshConstants.ORIENTATIONS_THIS_SIDE_UP));
                 }
                 // Possibly give a non-standard material
                 double materialChance = random.NextDouble();
@@ -368,7 +368,7 @@ namespace SC.Core.ObjectModel.Generator
                 // Possibly make it non rotatable
                 if (random.NextDouble() > 0.9)
                 {
-                    nextTetrisItem.ForbiddenOrientations = new HashSet<int>(MeshConstants.ORIENTATIONS_THIS_SIDE_UP);
+                    nextTetrisItem.ForbiddenOrientations = new HashSet<int>(MeshConstants.ORIENTATIONS.Except(MeshConstants.ORIENTATIONS_THIS_SIDE_UP));
                 }
                 // Possibly give a non-standard material
                 double materialChance = random.NextDouble();

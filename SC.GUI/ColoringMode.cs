@@ -16,6 +16,10 @@ namespace SC.GUI
         /// </summary>
         Random,
         /// <summary>
+        /// Pieces of the same shape share a color (makes the piece types of an instance easy to tell apart).
+        /// </summary>
+        Shape,
+        /// <summary>
         /// Class dependent coloring to emphasize the different material-classes of the items
         /// </summary>
         ClassDependent,
